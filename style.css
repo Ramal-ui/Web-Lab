@@ -1,0 +1,278 @@
+/* --- BASE STYLES (Sənin kodun) --- */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#fff;
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden; /* Sağ tərəfə sürüşmənin qarşısını almaq üçün */
+}
+
+/* HEADER */
+header{
+  width:100%;
+  padding:20px 60px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:absolute;
+  top:0;
+  left:0;
+  z-index:10;
+}
+
+.logo{
+  font-size:24px;
+  font-weight:700;
+}
+
+nav{
+  display:flex;
+  gap:40px;
+}
+
+nav a{
+  text-decoration:none;
+  color:#111;
+  font-size:15px;
+}
+
+.header-buttons{
+  display:flex;
+  gap:15px;
+}
+
+.btn-outline{
+  padding:10px 22px;
+  border:1px solid #000;
+  border-radius:12px;
+  background:#b8f5a5;
+  cursor:pointer;
+}
+
+.btn-dark{
+  padding:10px 22px;
+  border:none;
+  border-radius:12px;
+  background:#000;
+  color:#fff;
+  cursor:pointer;
+}
+
+/* HERO */
+.hero{
+  min-height:auto;
+  background:linear-gradient(to bottom,#b8f5a5,#4ef0d8);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:140px 20px 80px;
+}
+
+.rating{
+  font-size:15px;
+  margin-bottom:20px;
+}
+
+.hero h1{
+  font-size:42px;
+  line-height:1.2;
+  max-width:850px;
+  font-weight:800;
+  margin-bottom:25px;
+}
+
+.hero-buttons{
+  display:flex;
+  gap:20px;
+}
+
+.hero-buttons button{
+  padding:16px 34px;
+  border-radius:14px;
+  font-size:18px;
+  cursor:pointer;
+}
+
+.dark-btn{
+  border:none;
+  background:#000;
+  color:#fff;
+}
+
+/* BRANDS */
+.brands{
+    background:#000;
+    padding:30px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.brand{ color:#fff; white-space:nowrap; }
+
+/* BRAND FONTS */
+.ring{ font-size:13px; letter-spacing:2px; font-family:Georgia, serif; }
+.lomi{ font-size:44px; font-weight:800; font-family:Arial Black, sans-serif; text-transform:lowercase; }
+.gorjana{ font-size:34px; font-family:'Trebuchet MS', sans-serif; font-weight:400; }
+.hint{ font-size:42px; font-weight:700; font-family:Verdana, sans-serif; }
+.venus{ font-size:22px; letter-spacing:3px; font-family:Georgia, serif; }
+.obvi{ font-size:40px; font-weight:900; font-family:Impact, sans-serif; }
+
+/* RESULTS SECTION */
+.results-section{
+    background:#050505;
+    padding:90px 70px;
+    color:#fff;
+}
+
+.results-top{ text-align:center; margin-bottom:60px; }
+.results-top h2{ font-size:64px; font-weight:800; margin-bottom:18px; }
+
+.results-content{
+    display:flex;
+    gap:60px;
+    align-items:center;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.chart-box{
+    width:780px;
+    height:360px;
+    position:relative;
+}
+
+.side-cards{
+    display:flex;
+    flex-direction:column;
+    gap:28px;
+}
+
+.mini-card{
+    width:220px;
+    height:140px;
+    border-radius:14px;
+    border:1px solid rgba(255,255,255,0.08);
+    background:linear-gradient(180deg,#0c5b47,#0d0d0d);
+}
+
+/* AUDIENCE SECTION */
+.audience-section{
+    background:#050505;
+    color:#fbfafa;
+    padding:80px 60px 120px;
+}
+
+.audience-header{ text-align:center; margin-bottom:70px; }
+.audience-header h2{ font-size:58px; font-weight:800; }
+
+.audience-content{ display:flex; justify-content:flex-start; }
+.left-box{ max-width:600px; }
+.left-box h3{ font-size:42px; font-weight:800; margin-bottom:25px; }
+
+/* GROWTH SECTION */
+.growth-section{
+    background:#050505;
+    color:#fff;
+    padding:100px 60px;
+}
+
+.growth-top{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:80px;
+    margin-bottom:80px;
+    flex-wrap:wrap;
+}
+
+.growth-image img{ width:420px; border-radius:16px; }
+
+.growth-cards{
+    display:flex;
+    gap:25px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{ width:320px; border-radius:12px; overflow:hidden; }
+.card-header{ padding:18px; background:#f3d37a; } /* yellow default */
+.card-body{ background:#f5f5f5; padding:20px; color:#333; }
+
+/* TESTIMONIAL & CTA */
+.gradient-wrapper{ background:linear-gradient(#b8f5a5,#4ef0d8); padding:80px 0; }
+.testimonial-section{ text-align:center; padding:0 60px 60px; }
+.testimonial-card{ background:#eee; border-radius:16px; display:flex; max-width:900px; margin:0 auto; overflow:hidden; }
+.testimonial-text{ padding:30px; text-align:left; flex:1; color: #000; }
+.testimonial-img img{ width:300px; height:100%; object-fit:cover; }
+
+.cta-section{ text-align:center; padding:60px 20px 0; }
+.cta-section h2{ font-size:48px; }
+
+/* FOOTER */
+.footer{ background:#000; color:#fff; padding:80px 60px; }
+.footer-container{ display:flex; justify-content:space-between; max-width:1100px; margin:0 auto; }
+.footer-col{ display:flex; flex-direction:column; gap:10px; min-width:200px; }
+
+/* ------------------------------------------------ */
+/* --- ADDING FULL RESPONSIVITY (YENİ ƏLAVƏLƏR) --- */
+/* ------------------------------------------------ */
+
+@media (max-width: 1024px) {
+  header { padding: 20px 30px; }
+  nav { gap: 20px; }
+  .results-section, .audience-section, .growth-section, .footer { padding: 60px 30px; }
+  .chart-box { width: 100%; }
+}
+
+@media (max-width: 768px) {
+  /* Header */
+  header { position: relative; flex-direction: column; gap: 20px; padding: 20px; }
+  nav { gap: 15px; flex-wrap: wrap; justify-content: center; }
+  
+  /* Hero */
+  .hero { padding: 60px 20px; }
+  .hero h1 { font-size: 32px; }
+  .hero-buttons { flex-direction: column; width: 100%; }
+  .hero-buttons button { width: 100%; }
+
+  /* Results */
+  .results-top h2 { font-size: 40px; }
+  .results-content { flex-direction: column; }
+  .side-cards { flex-direction: row; flex-wrap: wrap; justify-content: center; width: 100%; }
+
+  /* Audience */
+  .audience-header h2 { font-size: 36px; }
+  .audience-content { text-align: center; justify-content: center; }
+  .left-box h3 { font-size: 28px; }
+
+  /* Growth */
+  .growth-top { flex-direction: column; text-align: center; }
+  .growth-image img { width: 100%; max-width: 400px; }
+  .growth-header h2 { font-size: 36px; }
+
+  /* Testimonial */
+  .testimonial-card { flex-direction: column; }
+  .testimonial-img img { width: 100%; height: 250px; }
+
+  /* Footer */
+  .footer-container { flex-direction: column; gap: 40px; text-align: center; align-items: center; }
+}
+
+@media (max-width: 480px) {
+  .logo { font-size: 20px; }
+  .results-top h2, .audience-header h2, .cta-section h2 { font-size: 28px; }
+  .brands { justify-content: center; }
+  .brand { font-size: 80%; } /* Marka adlarını bir az kiçiltmək üçün */
+  .side-cards .mini-card { width: 100%; }
+}
